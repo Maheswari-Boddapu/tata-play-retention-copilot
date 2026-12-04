@@ -1267,3 +1267,6 @@ The copilot combines predictive risk information with policy retrieval and struc
 This project demonstrates an end-to-end subscriber retention and support workflow. It combines data cleaning, SQL analysis, churn prediction, customer segmentation, recharge forecasting, ticket classification, structured extraction, policy retrieval, and personalised retention recommendations.
 
 The final copilot uses subscriber data, machine-learning predictions, and retrieved policy information to generate structured retention briefs while applying validation and fallback mechanisms to improve reliability.
+# tata-play-retention-copilot
+Tata Play Subscriber Retention and Support Copilot using Python, SQL, Machine Learning and RAG
+
