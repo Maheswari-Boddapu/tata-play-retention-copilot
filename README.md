@@ -23,12 +23,27 @@ The final system produces churn predictions, customer segments, ticket classific
 tata_play_capstone/
 │
 ├── data/
-│   ├── raw/few_shot_examples.csv,plans.csv,policy_eval.csv,recharges.csv,
-            subscribers.csv,tickets.csv
-│   ├── clean/plans.csv,recharges.csv,subscribers.csv
-│   ├── policies/cancellation_policy.txt,plan_change_policy.txt,
-                 recharge_and_refund_policy.txt,retention_offers_policy.txt
-                 technical_support_policy.txt             
+│   │
+│   ├── raw/
+│   │   ├── few_shot_examples.csv
+│   │   ├── plans.csv
+│   │   ├── policy_eval.csv
+│   │   ├── recharges.csv
+│   │   ├── subscribers.csv
+│   │   └── tickets.csv
+│   │
+│   ├── clean/
+│   │   ├── plans.csv
+│   │   ├── recharges.csv
+│   │   └── subscribers.csv
+│   │
+│   ├── policies/
+│   │   ├── cancellation_policy.txt
+│   │   ├── plan_change_policy.txt
+│   │   ├── recharge_and_refund_policy.txt
+│   │   ├── retention_offers_policy.txt
+│   │   └── technical_support_policy.txt
+│   │
 │   └── tataplay.db
 │
 ├── outputs/
@@ -59,12 +74,12 @@ tata_play_capstone/
 ├── part_d2.py
 ├── part_d3.py
 ├── copilot.py
+│
 ├── requirements.txt
 ├── project_structure.txt
 ├── README.md
 └── .gitignore
 ```
-
 ## 2.2 Environment setup
 
 Python 3.11.9 was used for this project.
